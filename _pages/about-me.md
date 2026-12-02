@@ -17,7 +17,7 @@ ZX Spectrum followed, QL... After that my interests leaned towards Bulletin Boar
 Later I upgraded it to an Amiga 2000 with [an ISDN card](http://www.bboah.com/index.php?action=artikel&cat=60&id=2567&artlang=en) built in, even added SCSI tape backup using [DC-6525 tapes](http://en.wikipedia.org/wiki/Quarter-inch_cartridge#3M_Data_Cartridge_.28DC.29) (wow, 525 MB native capacity!). I used [Xenolink](http://homepages.pavilion.co.uk/stevebird/xenolink/xenolink.htm) as BBS software, very clever multitasking BBS software. I wrote [some software for Xenolink too](http://cd.textfiles.com/amigama/amigama199703/Spisy/SIEC/AMIL/AMIL.guide).
 
 ```
- Ron
+ cyberjunky
  E-Mail   : ron@ahwbbs.xs4all.nl
             ronan@hacktic.nl
  Projects : ProbeSCSI
@@ -33,10 +33,10 @@ This was one of my BBS ASCII art banners:
 
 ```
 +----------------------+-----------------------------------------------------+
-| Ron                  | 'Hey, we could get Butthead to sit on a glass and   |
+| cyberjunky           | 'Hey, we could get Butthead to sit on a glass and   |
 | r..@ahwbbs.xs4all.nl |  fart.' 'What's so scientific about that?'          |
 | Amiga Hardware BBS   | 'Nothin'. Until you light it.' -- Beavis & Butthead |
-| +31-1840-99935 (USR V34 & ISDN 64Kb) or +31-1840-90323 (USR V32bis,  HST)  |
+| +31-7196-69302 (USR V34 & ISDN 64Kb) or +31-1738-82153 (USR V32bis,  HST)  |
 +-----------------------+----------------------------------------------------+
 -- Via Xenolink 1.95, XenolinkUUCP 1.0
 ```
