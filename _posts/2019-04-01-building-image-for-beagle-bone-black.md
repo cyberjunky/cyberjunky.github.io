@@ -7,7 +7,7 @@ tags:
 - knx
 - beaglebone
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: "Installation commands and log for building your own image with KNX and 1-wire\
   \ support.\n\n\nInstall and configure the 1-wire daemon\n\n# Download base image:\
   \ \nhttps://rcn-ee.net/rootfs/2018-09-11/flasher/BBB-eMMC-flasher-debian-9.5-console-armhf-2018-09-11-2gb.img.xz\n\

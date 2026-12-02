@@ -8,7 +8,7 @@ tags:
 - wemo
 - home-assistant-addon esphome
 category: arduino
-author: Ron
+author: cyberjunky
 excerpt: 'ESPhomeyaml was already a great add-on for Home Assistant, you could program,
   compile and flash an ESP node just from your browser. And if you wanted to update
   it, you just compiled it again and used OTA flashing, auto-reboot node and up again.

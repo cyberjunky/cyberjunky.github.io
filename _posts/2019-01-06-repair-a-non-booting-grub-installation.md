@@ -5,7 +5,7 @@ date: 2019-01-06 11:19:23 +0000
 tags:
 - linux
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: "Today I had to fix two issues with my computer not booting through grub\n\
   \nbootloader.\n\nOne of the reasons was a failed installation of Ubuntu due to using\
   \ an\n\nUSB stick with a corrupt image on it.\n\n\nA little Google query found a\

@@ -2,7 +2,7 @@
 layout: post
 title: Using Shotwell to manage photos on share
 date: 2020-03-18 10:56:20 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Shotwell cannot cope with auto-mounted shares made by files/nautilus on
   Ubuntu.
 

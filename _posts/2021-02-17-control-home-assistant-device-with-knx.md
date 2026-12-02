@@ -6,7 +6,7 @@ tags:
 - knx
 - home-assistant
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: "Had to look up some posts before I got it working, so this is a note to\
   \ myself.\n\nFirst you need to allow the KNX Group Addresses you want to trigger\
   \ on to hit Home Assistants event bus, in this example 0/0/1.\n\nknx:\n  fire_event:\

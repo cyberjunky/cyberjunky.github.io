@@ -5,7 +5,7 @@ date: 2019-01-06 11:20:03 +0000
 tags:
 - rasberry-pi
 category: rasberry-pi
-author: Ron
+author: cyberjunky
 excerpt: 'http://store.raspberrypi.com/projects/rpi-monitor
 
 

@@ -6,7 +6,7 @@ tags:
 - home-assistant
 - custom_components
 category: home-assistant
-author: Ron
+author: cyberjunky
 excerpt: 'You can find my custom components here:
 
 

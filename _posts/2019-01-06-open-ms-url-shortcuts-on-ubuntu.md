@@ -5,7 +5,7 @@ date: 2019-01-06 11:17:16 +0000
 tags:
 - ubuntu
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: 'We need to create a wrapper script and associate the file type with it.
 
 

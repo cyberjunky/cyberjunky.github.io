@@ -7,7 +7,7 @@ tags:
 - amazon
 - ghost
 category: aws
-author: Ron
+author: cyberjunky
 excerpt: 'I decided to switch to only using Home Assistant OS for running servers,
   I have an Intel NUC (development) and Home Assistant Blue (production), they run
   Home Assistant and do some file sharing and DSMR smartmeter energy readings.

@@ -6,7 +6,7 @@ tags:
 - fixes
 - android
 category: fixes
-author: Ron
+author: cyberjunky
 excerpt: "Make sure you have latest SDK platform tools installed and have\n\ndownloaded\
   \ and unpack correct image fot your tablet.\n\n\nThese proceed with these steps:\n\
   \n\n    ron@ron-ubuntu:~/Android/Sdk/platform-tools$ ./fastboot devices\n    08554881\

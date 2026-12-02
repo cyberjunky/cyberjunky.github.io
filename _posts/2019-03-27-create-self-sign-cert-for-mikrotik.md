@@ -6,7 +6,7 @@ tags:
 - mikrotik
 - routeros
 category: mikrotik
-author: Ron
+author: cyberjunky
 excerpt: '/certificate add name=SSL common-name=SSL key-size=2048
 
   /certificate create-certificate-request template=SSL key-passphrase=mypassword123

@@ -2,7 +2,7 @@
 layout: post
 title: Force Chromecast to update it's firmware
 date: 2019-01-04 10:54:01 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'I noticed that some of my Google Chromecasts were on an older firmware version.
 
 

@@ -5,7 +5,7 @@ date: 2020-09-11 12:36:04 +0000
 tags:
 - HUAWEI, AMD, Ryzen, R5
 category: HUAWEI, AMD, Ryzen, R5
-author: Ron
+author: cyberjunky
 excerpt: 'I couldn''t wait any longer for the bare-bone AMD''s to become available
   again in the Netherlands and wanted a modern, small laptop with more then the standard
   FHD resolution, 16GB Memory and 512GB SSD and AMD Ryzen below the €1000 range.

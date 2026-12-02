@@ -3,7 +3,7 @@ layout: page
 title: Solar Power
 date: 2019-01-06 11:45:39 +0000
 permalink: /solar-power/
-author: Ron
+author: cyberjunky
 excerpt: "Seven ZN Shine panels on the roof, an Omnik 1.5 inverter, and the logger that pushes the numbers to PVOutput."
 ---
 

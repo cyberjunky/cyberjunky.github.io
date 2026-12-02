@@ -2,7 +2,7 @@
 layout: page
 title: About this site
 permalink: /about/
-author: Ron
+author: cyberjunky
 excerpt: "CyberJunky's Blog is a personal tech blog by cyberjunky covering home automation, KNX, solar power, and anything else that lands on the workbench."
 ---
 

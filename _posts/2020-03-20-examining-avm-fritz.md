@@ -6,7 +6,7 @@ tags:
 - hacks
 - fritz!box
 category: hacks
-author: Ron
+author: cyberjunky
 excerpt: "Some steps too take a closer look to AVM's firmware\n\n$ mkdir ~/Firmware;\
   \ cd ~/Firmware\n$ wget https://download.avm.de/fritzbox/fritzbox-7590/other/fritz.os/FRITZ.Box_7590-07.13.image\n\
   \n$ sudo apt install binwalk\n\n$ ls\nFRITZ.Box_7590-07.13.image\n$ binwalk --signature\

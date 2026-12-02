@@ -7,7 +7,7 @@ tags:
 - home server
 - NUC
 category: home-assistant
-author: Ron
+author: cyberjunky
 excerpt: 'My D.I.Y. i3 board running Ubuntu 18 and Docker with Supervised HA for a
   long became unsupported, and in unhealthy state according to Hass.io, so I was looking
   at a Intel NUC to test running Home Assistant OS with add-ons only. And possibly

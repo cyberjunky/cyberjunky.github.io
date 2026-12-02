@@ -7,7 +7,7 @@ tags:
 - jung
 - multistation
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: "Art. No. 23066REGHE\n\nI bought a few of these modules some time ago, they\
   \ were used for a short period in holiday homes and replaced by another non KNX\
   \ solution. Recently I had some time to look at them in detail, configure them with\

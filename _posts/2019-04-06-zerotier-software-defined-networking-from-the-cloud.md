@@ -7,7 +7,7 @@ tags:
 - vpn
 - hass.io add-on
 category: sdn
-author: Ron
+author: cyberjunky
 excerpt: 'I never heard of ZeroTier One until Frenck created a Hass.io Add-on for
   it.
 

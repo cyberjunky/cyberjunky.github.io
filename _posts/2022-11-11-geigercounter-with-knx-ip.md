@@ -2,7 +2,7 @@
 layout: post
 title: Geigercounter with KNX IP
 date: 2022-11-11 14:21:48 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Having a KNX IP backbone with IP routers working I wanted to see if I can
   build some DIY sensors using it, and check if this is a stable solution for non-critical
   use cases.
