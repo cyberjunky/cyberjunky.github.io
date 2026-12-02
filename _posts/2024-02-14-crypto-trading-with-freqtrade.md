@@ -2,7 +2,7 @@
 layout: post
 title: Crypto trading with freqtrade
 date: 2024-02-14 09:15:48 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Some snippets/notes on how to use freqtrade.
 
 

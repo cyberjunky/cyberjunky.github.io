@@ -7,7 +7,7 @@ tags:
 - razberry
 - z-wave
 category: rasberry-pi
-author: Ron
+author: cyberjunky
 excerpt: "Steps on how to remove Razberry bloated/unneeded files:\n\n\nCloud connect\
   \ stuff:\n\n\n    # /etc/init.d/zbw_connect stop\n    # rm -rf /etc/zbw\n    # rm\
   \ -rf /var/webif\n\n\n\nMongoose:\n\n\n    # /etc/init.d/mongoose stop\n    # rm\

@@ -2,7 +2,7 @@
 layout: post
 title: Updating rooted Toon 5.28.6
 date: 2020-05-14 13:17:35 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Login to Toon:
 
   $ ssh -c aes128-cbc -oKexAlgorithms=+diffie-hellman-group1-sha1 root@192.168.x.y

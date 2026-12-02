@@ -6,7 +6,7 @@ tags:
 - linux
 - virtualbox
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: 'Some notes regarding exposing a PCI card inside a Virtualbox VM
 
 

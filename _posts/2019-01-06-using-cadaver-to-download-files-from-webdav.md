@@ -5,7 +5,7 @@ date: 2019-01-06 11:22:25 +0000
 tags:
 - ubuntu
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: "My Ubuntu installation refuses to mount a particular webdave share.\n\n\
   Using a share and GUI browser is for Windows users anyway.\n\n\nSo I used cadaver\
   \ instead!\n\n\n    $ sudo apt-get cadaver\n\n\n\nConnect to your webdav share\n\

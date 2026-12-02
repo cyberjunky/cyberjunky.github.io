@@ -9,7 +9,7 @@ tags:
 - linux
 - ets
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'Setup image and install tools for building your a KNX IP interface for ETS5
   and 1-wire support.
 

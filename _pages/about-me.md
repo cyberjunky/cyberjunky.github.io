@@ -3,14 +3,14 @@ layout: page
 title: About
 date: 2019-01-06 11:33:39 +0000
 permalink: /about-me/
-author: Ron
-excerpt: "Who is Ron? From a ZX81 and an Amiga BBS to Linux, cyber security, home automation and open-source Python projects."
+author: cyberjunky
+excerpt: "Who is cyberjunky? From a ZX81 and an Amiga BBS to Linux, cyber security, home automation and open-source Python projects."
 ---
 
 {% raw %}
-<img class="portrait" src="/assets/images/2019/01/ron-4.jpg" alt="Ron" width="200" height="200">
+<img class="portrait" src="/assets/images/2019/01/ron-4.jpg" alt="cyberjunky" width="200" height="200">
 
-Hi, my name is Ron.
+Hi, I'm cyberjunky.
 
 I’ve been involved with technology since the early eighties when I bought my first computer, a [Sinclair ZX81 computer](http://en.wikipedia.org/wiki/ZX81) with a whopping 1KB of RAM.  
 ZX Spectrum followed, QL... After that my interests leaned towards Bulletin Board Systems and Amiga. So I started the 'AHWBBS' - Amiga Hardware BBS, first on an Amiga 500 with a US Robotics HST modem (import) attached, later I added a USR Dual Standard model. It had an external xxMB hard-drive connected via an [ST-506 controller](http://www.bboah-works.de/bboahfaq/index.php?action=artikel&cat=71&id=3260&artlang=en).  
@@ -59,9 +59,9 @@ I still repair stuff if asked (broken iPhone displays for family, MacBooks), hac
 
 If you have any feedback or questions, please let me know!
 
-TL;DR My name is Ron, had a few computers, wrote some software... in fact still doing that... I also void warranties.
+TL;DR I'm cyberjunky, had a few computers, wrote some software... in fact still doing that... I also void warranties.
 
 I hope you like my blog and thanks for visiting!
 
-RDNZL, aka CyberJunky.
+CyberJunky.
 {% endraw %}

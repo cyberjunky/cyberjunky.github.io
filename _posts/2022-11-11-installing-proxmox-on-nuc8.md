@@ -2,7 +2,7 @@
 layout: post
 title: Installing Proxmox on a Intel NUC
 date: 2022-11-11 14:21:26 +0000
-author: Ron
+author: cyberjunky
 excerpt: "I installed Proxmox on a spare NUC8 to run all kind of things and get Proxmox\
   \ experience.\n\n\nHardware\n\n * Intel NUC with at least 8 GB of memory plus required\
   \ VM memory size, I use 32 GB.\n * Make sure you have enough hard-drive space. I\

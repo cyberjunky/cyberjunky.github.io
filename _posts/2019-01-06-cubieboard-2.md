@@ -5,7 +5,7 @@ date: 2019-01-06 11:08:17 +0000
 tags:
 - cubieboard
 category: cubieboard
-author: Ron
+author: cyberjunky
 excerpt: 'My Cubieboard2 server is running fine for Months now!
 
   '

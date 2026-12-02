@@ -5,7 +5,7 @@ date: 2020-10-18 17:40:48 +0000
 tags:
 - home-assistant
 category: home-assistant
-author: Ron
+author: cyberjunky
 excerpt: 'Some commands to investigate and cleanup my Home Assistant database.
 
 

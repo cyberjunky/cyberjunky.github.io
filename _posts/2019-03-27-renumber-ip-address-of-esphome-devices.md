@@ -5,7 +5,7 @@ date: 2019-03-27 15:27:14 +0000
 tags:
 - home-assistant-addon esphome
 category: home-assistant-addon esphome
-author: Ron
+author: cyberjunky
 excerpt: "I had my network IP address range renamed because of an ISP change, and\
   \ forgot to change the static IP's of my ESPHome nodes before the switch.\n\nThese\
   \ are the steps to re-program them using the same server.\n\nFirst change the static\

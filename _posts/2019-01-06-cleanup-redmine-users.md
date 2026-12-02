@@ -6,7 +6,7 @@ tags:
 - redmine
 - mysql
 category: redmine
-author: Ron
+author: cyberjunky
 excerpt: "Startup MySQL tool\n\n\n    # mysql -u root -p redmine\n\n\n\nMaybe first\
   \ use below queries with SELECT to see what matches there are,\n\nbefore running\
   \ with DELETE.\n\nThese will show records with state register from 7 days or older.\n\

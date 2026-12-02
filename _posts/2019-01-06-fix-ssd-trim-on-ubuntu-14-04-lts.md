@@ -6,7 +6,7 @@ tags:
 - ubuntu
 - ssd
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: 'In Ubuntu 14.04 LTS SSD Trim is enabled by default.
 
 

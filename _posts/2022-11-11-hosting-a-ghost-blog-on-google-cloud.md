@@ -2,7 +2,7 @@
 layout: post
 title: Hosting a Ghost blog on Google Cloud
 date: 2022-11-11 15:25:50 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'I switched from the paid (although cheap) AWS Lightsail to Google Compute
   Engine for hosting this blog.
 

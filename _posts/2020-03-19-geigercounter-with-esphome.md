@@ -6,7 +6,7 @@ tags:
 - esphome
 - home-assistant
 category: esphome
-author: Ron
+author: cyberjunky
 excerpt: "I had this Geiger counter DIY Kit for Arduino laying around for a long time\
   \ and decided to connect it to my Home Assistant installation using ESPHome.\n\n\
   I'm using a Wemos D1 mini, even though the counter works at 5V and the IO pins accept\

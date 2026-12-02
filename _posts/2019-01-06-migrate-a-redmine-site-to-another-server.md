@@ -5,7 +5,7 @@ date: 2019-01-06 11:14:47 +0000
 tags:
 - redmine
 category: redmine
-author: Ron
+author: cyberjunky
 excerpt: "On current server:\n\n\n    # service apache2 stop\n    # cd /opt/redmine/files\n\
   \    # scp -r * root@:/opt/redmine/files\n\n\n\nMake MySQL backup\n\n\n    # mysqldump\
   \ -u root -p redmine >/root/dump.sql\n    # scp /root/dump.sql root@1:/root\n\n\n\

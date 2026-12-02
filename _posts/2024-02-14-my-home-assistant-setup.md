@@ -2,7 +2,7 @@
 layout: post
 title: My Home Assistant Setup - Part 1
 date: 2024-02-14 09:11:56 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'I use Home Assistant for quite some years now, started to run it on a Raspberry
   Pi, a NUC, later went for Home Assistant Blue, and recently bought a Home Assistant
   Yellow, specially for the built-in radio''s and faster Raspberry CM4 module. https://www.raspberrypi.com/documentation/computers/compute-module.html

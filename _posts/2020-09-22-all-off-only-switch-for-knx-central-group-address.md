@@ -6,7 +6,7 @@ tags:
 - knx
 - home-assistant
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: "I had an issue where i have an All On/Off Central group address in KNX but\
   \ I didn't want to be able to do a Switch On All for a switch from Home Assistant.\n\
   \nI came up with a template switch like this:\n\nknx:\n   switch:\n      - name:\

@@ -6,7 +6,7 @@ tags:
 - ubuntu
 - chrome
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: "Chromium on Ubuntu 14.04 doesn't use Netscape plugin API anymore, it\n\n\
   simply not there.\n\nThe Chrome browser has support for Flash, so the following\
   \ steps\n\ndownload Chrome, extract it's Flashplayer and install it for Chromium.\n\

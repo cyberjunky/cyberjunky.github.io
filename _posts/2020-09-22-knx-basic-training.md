@@ -6,7 +6,7 @@ tags:
 - knx
 - certification
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'A month ago I came across an online E-learning Basic Course KNX from GlobalVizion,
   which was discounted because of the COVID pandemic. I bought it and finished it
   a few weeks later, it''s a theoretical part and a practical part.

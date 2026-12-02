@@ -5,7 +5,7 @@ date: 2019-01-06 11:16:43 +0000
 tags:
 - ssd
 category: ssd
-author: Ron
+author: cyberjunky
 excerpt: "I'm the proud owner of a dead OCZ Vertex 2 SSD.\n\nIt was working for more\
   \ than 1,5 years in a Ubuntu server without any\n\nproblem.\n\nAn after a reboot/power\
   \ cycle last week it died.\n\n\nThe green LED goes on and stays on, no red LED blinking\

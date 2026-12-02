@@ -9,7 +9,7 @@ tags:
 - home-assistant
 - omnik
 category: wemo
-author: Ron
+author: cyberjunky
 excerpt: 'For a long time I wanted to disconnect my Omnik Inverter from my WiFi network
   and stop uploading it''s data to the Omnik portal https://www.omnikportal.com/
 

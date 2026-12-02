@@ -6,7 +6,7 @@ tags:
 - virtualbox
 - linux
 category: virtualbox
-author: Ron
+author: cyberjunky
 excerpt: "I run several machines on top of Virtual Box on Debian (headless).\n\nHere\
   \ some notes I made...\n\n\nInstall latest version from virtualbox site\n\n\nThe\
   \ one in Ubuntu's repo is old\n\n\n    $ sudo vi /etc/apt/sources.list  \n\n\n\n\

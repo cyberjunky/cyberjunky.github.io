@@ -5,7 +5,7 @@ date: 2019-01-06 11:21:50 +0000
 tags:
 - ubuntu
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: "Was looking for a tool to backup some movies from YouTube to local\n\ndisk.\n\
   \nFound Minitube, it appears to be an excellent player too.\n\n\n    $ sudo apt-get\
   \ install minitube\n\n\n\nJust install and start it, search for a keyword and it\

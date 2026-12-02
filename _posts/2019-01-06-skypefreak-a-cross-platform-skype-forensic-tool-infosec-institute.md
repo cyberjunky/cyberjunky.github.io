@@ -7,7 +7,7 @@ tags:
 - forensic
 - hacks
 category: infosec
-author: Ron
+author: cyberjunky
 excerpt: 'http://resources.infosecinstitute.com/skypefreak-cross-platform-skype-forensic-tool/
 
   '

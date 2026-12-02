@@ -8,7 +8,7 @@ tags:
   - github-pages
   - python
 category: meta
-author: Ron
+author: cyberjunky
 excerpt: "A small Python toolkit that exports a whole Ghost blog through the Admin API and turns it into a static Jekyll site that GitHub Pages builds and serves for free. Code on GitHub."
 ---
 
