@@ -7,7 +7,7 @@ tags:
 - pixel
 - google
 category: android
-author: Ron
+author: cyberjunky
 excerpt: 'A developer preview of the new Android 12 is available, I installed it on
   my Pixel 3 XL, and it works fine, a lot of good news on social media too.
 

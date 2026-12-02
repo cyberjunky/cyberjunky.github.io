@@ -2,7 +2,7 @@
 layout: post
 title: My 15-Day KNX Home Automation Journey - Day 1
 date: 2025-03-12 14:16:30 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Transforming My Holiday Home with KNX Automation
 
   I''m thrilled to share that I''ve recently purchased a charming, albeit tiny, holiday

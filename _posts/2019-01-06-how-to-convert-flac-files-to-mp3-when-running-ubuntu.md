@@ -5,7 +5,7 @@ date: 2019-01-06 11:12:00 +0000
 tags:
 - ubuntu
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: "$ sudo apt-get install flac lame \n$ for f in *.flac; do flac -cd \"$f\"\
   \ | lame -b 320 - \"${f%.*}\".mp3; done\n\n"
 ---

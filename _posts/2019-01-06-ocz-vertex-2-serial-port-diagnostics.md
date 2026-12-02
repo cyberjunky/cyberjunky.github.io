@@ -5,7 +5,7 @@ date: 2019-01-06 11:16:14 +0000
 tags:
 - ssd
 category: ssd
-author: Ron
+author: cyberjunky
 excerpt: "Found my dead OCZ SSD drive again and connected it to the serial port of\n\
   \nmy Ubuntu desktop.\n\n\nThis is what I get upon startup when i connect to it at\
   \ 115200 Baud\n\n\n    CLI> PINRST\n    *** ROM 106 Mar 12 2009 20:29:35 ***\n \

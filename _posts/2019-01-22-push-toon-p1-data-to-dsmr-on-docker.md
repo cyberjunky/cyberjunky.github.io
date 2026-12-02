@@ -8,7 +8,7 @@ tags:
 - toon
 - dsmr
 category: solar
-author: Ron
+author: cyberjunky
 excerpt: 'I wanted to see what DSMR reader can tell from my power and gas usage over
   time, and also to get an insight in the costs. This until I have build a dashboard
   with the same functionality with Grafana.

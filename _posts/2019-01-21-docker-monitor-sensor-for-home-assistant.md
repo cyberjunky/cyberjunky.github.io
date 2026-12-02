@@ -7,7 +7,7 @@ tags:
 - custom_components
 - docker
 category: home-assistant
-author: Ron
+author: cyberjunky
 excerpt: "Found an interesting custom component sensor called docker_monitor.py here.\n\
   But since I use Hass.io it couldn't open docker's UNIX socket, this post describes\
   \ how to enable and use the TCP based API instead.\n\nCopy docker_monitor.py to\

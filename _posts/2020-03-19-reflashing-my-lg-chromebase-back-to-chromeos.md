@@ -6,7 +6,7 @@ tags:
 - ubuntu
 - chromeos
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: 'With a lot of effort (back then when not much was known) I flashed my LG
   Chromebase (22CV241) to use Coreboot and installed Ubuntu 14.04 LTS on it.
 

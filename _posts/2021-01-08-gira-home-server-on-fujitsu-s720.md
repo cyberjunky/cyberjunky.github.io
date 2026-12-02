@@ -8,7 +8,7 @@ tags:
 - hs4
 - gira
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'IMPORTANT NOTE: This setup is pure for testing/HSL development/knowledge
   gathering only, don''t use this in production environment or for replacement of
   the Home Server hardware. I''m not responsable for any possible damages!

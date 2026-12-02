@@ -2,7 +2,7 @@
 layout: post
 title: Compile package for Alpine Linux
 date: 2019-09-27 11:26:14 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Install Alpine Linux inside Virtual Box using this image, assign to DVD
   device, set network adapter to bridged, boot it, and login with root
 

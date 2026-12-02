@@ -7,7 +7,7 @@ tags:
 - rf
 - ets
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'I have some sections in my house where it''s impossible to get the green
   lifeline aka the KNX Cable to reach.
 

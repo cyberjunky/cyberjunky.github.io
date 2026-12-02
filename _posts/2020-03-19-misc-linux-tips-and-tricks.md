@@ -5,7 +5,7 @@ date: 2020-03-19 20:32:20 +0000
 tags:
 - linux
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: 'R Studio Data Recovery doesn''t start with:
 
   /usr/local/R-Studio/bin/R-Studio: error while loading shared libraries: librs_linux_r.so:

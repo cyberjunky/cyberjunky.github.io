@@ -7,7 +7,7 @@ tags:
 - home-assistant
 - tiny home
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'Welcome to My 15-Day KNX Home Automation Journey with Home Assistant!
 
 
@@ -33,5 +33,5 @@ Stay tuned for daily updates, tutorials, and reviews as I navigate the ins and o
 
 Happy automating!
 
-Ron
+cyberjunky
 {% endraw %}

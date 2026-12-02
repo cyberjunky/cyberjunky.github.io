@@ -2,7 +2,7 @@
 layout: post
 title: How to install Wallabag on Debian
 date: 2023-12-23 17:23:07 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Was looking for a tool to store my bookmarks and items to read. Did this
   by sending myself e-mails which was not very clean...
 

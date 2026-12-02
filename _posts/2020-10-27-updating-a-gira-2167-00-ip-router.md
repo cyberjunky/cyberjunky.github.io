@@ -6,7 +6,7 @@ tags:
 - knx
 - gira
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'I bought a second hand IP router to replace my IP interface, I''m trying
   to setup a IP backbone so I can extend my KNX network to the Shed via power-line
   modules. A second IP router is underway shortly.

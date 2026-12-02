@@ -7,7 +7,7 @@ tags:
 - home-assistant
 - hack
 category: esphome
-author: Ron
+author: cyberjunky
 excerpt: "In this post I describe the steps needed to prepare a LSC Smart Connect\
   \ power plug -sold by Action- for use with Home Assistant/ESPHome. I simply gathered\
   \ instructions I found on the web.\n\nYou need to be able to solder thin copper\

@@ -8,7 +8,7 @@ tags:
 - dkim
 - spf
 category: security
-author: Ron
+author: cyberjunky
 excerpt: 'About SPF, DMARC and DNSSEC
 
   DMARC:

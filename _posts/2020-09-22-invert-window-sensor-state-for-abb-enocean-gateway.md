@@ -7,7 +7,7 @@ tags:
 - enocean
 - home-assistant
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'I use a ABB EnOcean EG/A32.2.1 EnOcean to KNX Gateway, a wonderful device,
   but I ran into an issue where a Eltako FTKE door window sensor (F6-10-00) reported
   0 - Close; 1 - Open

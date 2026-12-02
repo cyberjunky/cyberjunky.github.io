@@ -6,7 +6,7 @@ tags:
 - linux
 - google
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: 'Ubuntu:
 
 

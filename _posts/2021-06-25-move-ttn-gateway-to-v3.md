@@ -7,7 +7,7 @@ tags:
 - lora
 - ttn
 category: thethingsnetwork
-author: Ron
+author: cyberjunky
 excerpt: "Finally had some time to move my TTN gateway from V2 to V2 network. Here\
   \ are the steps and screenshots.\n\nPrerequisites:\n- Running v1.08 gateway firmware\
   \ (beta)\n- User account for TTN console (Community Edition)\n\nVisit https://www.thethingsindustries.com/docs/download/\

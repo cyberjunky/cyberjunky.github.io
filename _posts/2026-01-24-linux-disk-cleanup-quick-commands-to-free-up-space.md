@@ -7,7 +7,7 @@ tags:
 - fixes
 - docker
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: "Running low on disk space? It happens to the best of us. Whether it's accumulated\
   \ cache files, forgotten Docker images, or orphaned Python virtual environments,\
   \ disk space has a way of disappearing. This quick reference guide covers the most\

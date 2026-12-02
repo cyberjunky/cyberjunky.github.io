@@ -5,7 +5,7 @@ date: 2019-01-06 11:13:45 +0000
 tags:
 - linux
 category: linux
-author: Ron
+author: cyberjunky
 excerpt: 'In my quest to find a modern Linux distribution which could run both
 
 

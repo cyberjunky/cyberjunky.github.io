@@ -6,7 +6,7 @@ tags:
 - knx
 - siemens
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'I needed binary inputs which could handle 230 Volt and simply have the option
   to send On, Off or Toggle to a Group Address using standard light switches with
   rocker-  and push switches. (for a good user experience)

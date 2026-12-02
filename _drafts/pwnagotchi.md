@@ -2,7 +2,7 @@
 layout: post
 title: Pwnagotchi
 date: 2024-04-06 17:12:34 +0000
-author: Ron
+author: cyberjunky
 excerpt: 'Pwnagotchi - Deep Reinforcement Learning instrumenting bettercap for WiFi
   pwning.Deep Reinforcement Learning instrumenting bettercap for WiFi pwning.
 

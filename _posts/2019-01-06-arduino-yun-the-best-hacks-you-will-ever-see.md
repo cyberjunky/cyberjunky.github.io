@@ -6,7 +6,7 @@ tags:
 - arduino
 - hacks
 category: arduino
-author: Ron
+author: cyberjunky
 excerpt: 'Link: http://www.open-electronics.org/arduino-yun-the-best-hacks-you-will-ever-see/'
 ---
 

@@ -5,7 +5,7 @@ date: 2019-01-06 11:14:14 +0000
 tags:
 - ubuntu
 category: ubuntu
-author: Ron
+author: cyberjunky
 excerpt: "Ok, sometimes you can't go around a Microsoft product because a crappy\n\
   \nsite is written in Silverlight and you can't go without it.\n\nThese steps install\
   \ a modified version of Wine and configure it so that\n\nthe site which I needed.\n\

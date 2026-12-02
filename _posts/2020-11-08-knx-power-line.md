@@ -8,7 +8,7 @@ tags:
 - powerline
 - fritz!box
 category: knx
-author: Ron
+author: cyberjunky
 excerpt: 'Like I wrote here I wanted to see if I could connect my Shed with KNX via
   power-line since I have no means of getting the KNX data bus there, and KNX RF doesn''t
   support extending a line over KNX RF. (Yet, I don''t know what ETS6 brings)

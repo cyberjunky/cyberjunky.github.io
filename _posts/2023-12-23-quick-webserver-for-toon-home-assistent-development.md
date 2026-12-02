@@ -2,7 +2,7 @@
 layout: post
 title: Quick webserver for Toon Home Assistant development
 date: 2023-12-23 17:42:30 +0000
-author: Ron
+author: cyberjunky
 excerpt: "import http.server\nimport socketserver\nfrom http import HTTPStatus\n\n\
   class MyServer(http.server.SimpleHTTPRequestHandler):\n    \n    def do_GET(self):\n\
   \        \n        # toon_smartmeter\n        if self.path == '/hdrv_zwave?action=getDevices.json':\n\
